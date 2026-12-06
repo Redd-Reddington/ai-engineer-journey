@@ -1,3 +1,4 @@
    {
-     "python.analysis.extraPaths": ["./objectOrientedPython", "./library_app"]
+     "python.analysis.extraPaths": ["./objectOrientedPython", "./library_app", "./pipeline"]
    }
+

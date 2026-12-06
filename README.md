@@ -42,6 +42,7 @@ A 26-week plan to become an Applied AI Engineer.
 - [x] Wed: Python meets SQL (psycopg, SQLAlchemy, `read_sql`, `to_sql`), wrote `pipeline/netflix_pipeline.py`: extract the raw CSV, clean, validate, load into Postgres
 - [x] Thu: Async and APIs (asyncio, httpx), fetched World Bank indicators for Ghana concurrently, parsed the JSON into a pandas DataFrame and loaded it into Postgres plus an Open-Meteo weather call.
 - [x] Fri: deepened the Netflix analysis (groupby and pivot-table insights, correlation, outliers), findings written as markdown cells with caveats
+- [x] Sat: main analysis (7 questions answered with charts, numbers and caveats), structured the notebook as a narrative, Khan Academy statistics.
 
 
 
