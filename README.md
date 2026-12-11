@@ -49,6 +49,7 @@ A 26-week plan to become an Applied AI Engineer.
 ### Week 5: Publish Your First Project
 - [x] Mon: wrote conclusions and limitations for the Netflix analysis, 3Blue1Brown linear algebra episodes 7-10
 - [x] Tue: linear algebra episodes 11-16 (cross products, Cramer's rule, change of basis, eigenvectors, abstract vector spaces) with `np.linalg.eig` experiments, Khan Academy normal and binomial distributions
+- [x] Wed: Khan Academy conditional probability and Bayes' theorem (checked on the Netflix data), wrote the project README (problem, data, methods, findings, how to reproduce)
 
 
 ## Mini-project: Word-Frequency Analyzer
