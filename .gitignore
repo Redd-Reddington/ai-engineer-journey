@@ -12,3 +12,4 @@ movies_2015_plus.csv
 *.egg-info/
 .coverage.*
 *.png
+netflix_report.html

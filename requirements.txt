@@ -1,0 +1,17 @@
+# analysis
+
+numpy>=2.5.4
+pandas>=3.1.1
+matplotlib>=3.11.2
+seaborn>=0.13.2
+
+# notebook and reporting
+
+jupyter>=1.0
+nbconvert>=7.0
+
+# database
+
+SQLAlchemy>=2.1.9
+psycopg[binary]>=3.3.9
+python-dotenv>=1.2.4

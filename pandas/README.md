@@ -169,42 +169,77 @@ LIMITATIONS
 
 HOW TO REPRODUCE
 
-
-Clone Repository
- git clone <your-repository-url>
-
-Create Virtual Environment
+1. Create a Virtual Environment
  python -m venv .venv
 
-Activate Environment
+2. Activate the Environment
  .venv\Scripts\activate
 
-Install Dependencies
+3. Install Dependencies
  pip install -r requirements.txt
 
-Run ETL Pipeline
- python pipeline/netflix_pipeline.py
+4. Download the Dataset
+ Download:
 
-Open Notebook
- jupyter notebook
+ netflix_titles.csv
+ from:
 
- Open:
+ https://www.kaggle.com/datasets/shivamb/netflix-shows
 
- pandas/netflix_main_analysis.ipynb
+ Place it in:
 
- Run all cells from top to bottom.
+ pandas/
+
+5. Run the Entire Analysis
+ python pandas/reproduce.py
+
+ This automatically:
+
+ - Validates the raw dataset
+ - Cleans the data
+ - Checks the cleaned dataset
+ - Executes the notebook from top to bottom
+ - Generates an HTML report
+ - Output:
+
+ pandas/netflix_report.html
+
+6. Optional: Load into PostgreSQL
+ python pandas/reproduce.py --with-db
+
+ Before running this option:
+
+ 1.Copy:
+
+ .env.example
+
+ to:
+
+ .env
+
+ 2.Set your PostgreSQL credentials.
+
+ The script will then:
+
+ - Clean the data
+ - Validate the cleaned dataset
+ - Load the cleaned data into PostgreSQL
+ - Execute the notebook
+ - Generate the HTML report
 
 ----------------------------------------------------------------------
 
 PROJECT STRUCTURE
+
 pandas/
 │
 ├── netflix_main_analysis.ipynb
-├── netflix_eda.ipynb
+├── reproduce.py
 ├── netflix_titles.csv
 ├── netflix_clean.csv
-├── clean_eda.py
+├── netflix_report.html
 ├── clean_netflix.py
+├── clean_eda.py
 └── README.md
 
 -----------------------------------------------------------------------
