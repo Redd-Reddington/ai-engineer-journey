@@ -51,7 +51,9 @@ A 26-week plan to become an Applied AI Engineer.
 - [x] Tue: linear algebra episodes 11-16 (cross products, Cramer's rule, change of basis, eigenvectors, abstract vector spaces) with `np.linalg.eig` experiments, Khan Academy normal and binomial distributions
 - [x] Wed: Khan Academy conditional probability and Bayes' theorem (checked on the Netflix data), wrote the project README (problem, data, methods, findings, how to reproduce)
 - [x] Thu: polished the notebook (tidy code, removed dead cells, clear narrative), added requirements.txt and a reproduce script
-- [x] Fri: published the Netflix analysis (GitHub: <(https://github.com/Redd-Reddington/netflix-catalog-analysis)>), Kaggle: <(https://www.kaggle.com/code/reddreddington/notebook-netflix-catalog-analysis)>
+- [x] Fri: Published the Netflix analysis
+GitHub: [github.com/Redd-Reddington/netflix-catalog-analysis](https://github.com/Redd-Reddington/netflix-catalog-analysis)
+Kaggle: [kaggle.com/code/reddreddington/notebook-netflix-catalog-analysis](https://www.kaggle.com/code/reddreddington/notebook-netflix-catalog-analysis)
 
 
 ## Mini-project: Word-Frequency Analyzer
