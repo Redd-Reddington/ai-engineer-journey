@@ -54,6 +54,7 @@ A 26-week plan to become an Applied AI Engineer.
 - [x] Fri: Published the Netflix analysis
 GitHub: [github.com/Redd-Reddington/netflix-catalog-analysis](https://github.com/Redd-Reddington/netflix-catalog-analysis)
 Kaggle: [kaggle.com/code/reddreddington/notebook-netflix-catalog-analysis](https://www.kaggle.com/code/reddreddington/notebook-netflix-catalog-analysis)
+- [x] Sat: Feedback, 15 math problems (vectors, matrices, probability), enrolled in the Machine Learning Specialization and read the syllabus, wrote the Phase 1 review
 
 
 ## Mini-project: Word-Frequency Analyzer
